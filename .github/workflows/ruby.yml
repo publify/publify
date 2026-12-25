@@ -27,7 +27,7 @@ jobs:
 
     strategy:
       matrix:
-        ruby: ["3.2", "3.3", "3.4", "4.0"]
+        ruby: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     services:
       postgres:
@@ -57,7 +57,7 @@ jobs:
 
     strategy:
       matrix:
-        ruby: ["3.2", "3.3", "3.4", "4.0"]
+        ruby: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     services:
       mysql:
@@ -87,7 +87,7 @@ jobs:
 
     strategy:
       matrix:
-        ruby: ["3.2", "3.3", "3.4", "4.0"]
+        ruby: ["3.2", "3.3", "3.4", "4.0", "4.1"]
 
     steps:
       - uses: actions/checkout@v7
