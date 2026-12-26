@@ -105,6 +105,7 @@ RSpec.describe "comments/_comment.html.erb", type: :view do
 
   describe "XSS with onclick attribute", type: :view do
     it_behaves_like "CommentSanitization"
+
     def comment_options
       { body: %(<a href="#" onclick="javascript">bad link</a>) }
     end
@@ -237,6 +238,7 @@ RSpec.describe "comments/_comment.html.erb", type: :view do
 
   describe "XSS with onclick attribute and dofollow", type: :view do
     it_behaves_like "CommentSanitizationWithDofollow"
+
     def comment_options
       { body: %(<a href="#" onclick="javascript">bad link</a>) }
     end
